@@ -1,4 +1,4 @@
-# Keelwright Software Labs
+# Keelwright Software
 
 > *Transformamos ideas complejas en productos digitales de alto impacto.*
 
